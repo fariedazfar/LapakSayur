@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LapakSayur</string>
+    <string name="judul_stok">Stok harian</string>
+    <string name="judul_hitung_sisa">Hitung sisa</string>
+    <string name="judul_rencana">Rencana belanja</string>
+    <string name="judul_sayuran">Data sayuran</string>
+
+    <string name="kembali">Kembali</string>
+    <string name="batal">Batal</string>
+    <string name="simpan">Simpan</string>
+    <string name="hapus">Hapus</string>
+    <string name="tambah_sayuran">Tambah sayuran</string>
+    <string name="ubah_sayuran">Ubah sayuran</string>
+    <string name="hari_sebelumnya">Hari sebelumnya</string>
+    <string name="hari_berikutnya">Hari berikutnya</string>
+
+    <string name="kosong_sayuran">Belum ada sayuran.\nTambah yang pertama, misalnya Jahe.</string>
+    <string name="kosong_rencana_stok">Stok tanggal ini belum diisi.\nIsi stok dulu, lalu buka rencana lagi.</string>
+    <string name="kosong_rencana_cukup">Semua stok cukup.\nTidak ada yang perlu dibeli.</string>
+
+    <string name="stok_belum_diisi">Belum diisi</string>
+    <string name="stok_rincian">Sisa %1$s, target %2$s</string>
+    <string name="stok_rincian_beli">Sisa %1$s, beli %2$s</string>
+    <string name="stok_belum_dihitung_beli">Sisa belum dihitung, beli %1$s</string>
+    <string name="label_stok">Stok %1$s</string>
+    <string name="ingat_sebelum_belanja">Sudah ada belanja %1$s dari daftar tanggal ini. Isi sisa sebelum belanja, supaya tidak terhitung dua kali.</string>
+    <string name="label_isi">Isi</string>
+    <string name="label_beli">Beli %1$s</string>
+    <string name="label_cukup">Cukup</string>
+    <string name="lihat_rencana">Lihat rencana belanja</string>
+
+    <string name="jumlah_satuan">%1$s %2$s</string>
+    <string name="sisa_satuan">Sisa (%1$s)</string>
+    <string name="target_satuan">Target (%1$s)</string>
+    <string name="kurangi_sisa">Kurangi sisa</string>
+    <string name="tambah_sisa">Tambah sisa</string>
+    <string name="kurangi_target">Kurangi target</string>
+    <string name="tambah_target">Tambah target</string>
+    <string name="perlu_dibeli">Perlu dibeli</string>
+    <string name="stok_cukup">Stok sudah cukup, tidak perlu beli</string>
+    <string name="tanda_kosong">–</string>
+    <string name="simpan_lanjut">Simpan, lanjut %1$s</string>
+    <string name="salah_jumlah">Isi angka 0 atau lebih, misalnya 1000 atau 2,5</string>
+
+    <string name="rencana_untuk">Dari stok %1$s</string>
+    <string name="rencana_hitung">%1$s × %2$s</string>
+    <string name="harga_belum_diisi">%1$s, harga belum diisi</string>
+    <string name="beda_dari_stok">%1$s\nHitungan stok: %2$s</string>
+    <string name="isi_harga">Isi harga</string>
+    <string name="total_perkiraan">Perkiraan biaya</string>
+    <plurals name="tanpa_harga">
+        <item quantity="other">%1$d barang belum ada harganya</item>
+    </plurals>
+    <string name="simpan_daftar">Simpan daftar belanja</string>
+    <string name="buka_daftar">Buka daftar belanja</string>
+    <string name="tambah_barang">Tambah barang</string>
+    <string name="sayuran_baru">Sayuran baru</string>
+    <string name="semua_sudah_masuk">Semua sayuran sudah ada di daftar.</string>
+    <string name="keluarkan">Keluarkan dari daftar</string>
+    <string name="jumlah_akan_dibeli">Jumlah yang akan dibeli (%1$s)</string>
+    <string name="harga_per_satuan">Perkiraan harga per %1$s, boleh kosong</string>
+    <string name="kurangi_jumlah">Kurangi jumlah</string>
+    <string name="tambah_jumlah">Tambah jumlah</string>
+    <string name="salah_jumlah_nol">Isi jumlah lebih dari 0</string>
+    <string name="awalan_rupiah">Rp</string>
+    <string name="salah_harga">Isi harga tanpa koma, misalnya 20000</string>
+
+    <string name="judul_belanja">Daftar belanja</string>
+    <string name="kosong_belanja">Belum ada daftar belanja.\nBuka rencana belanja dari layar Stok, lalu simpan.</string>
+    <string name="kosong_barang">Daftar ini belum ada barangnya.</string>
+    <string name="kemajuan">%1$d dari %2$d sudah dibeli</string>
+    <string name="ringkas_perkiraan">Perkiraan %1$s</string>
+    <string name="ringkas_tercatat">Tercatat %1$s</string>
+    <string name="jumlah_sekitar">%1$s, sekitar %2$s</string>
+    <string name="jumlah_uang">%1$s, %2$s</string>
+    <string name="catat_harga_beli">Catat harga beli</string>
+    <string name="ubah_status_untuk">%1$s: %2$s. Ubah status</string>
+    <string name="selesai_belanja">Selesai belanja</string>
+    <string name="buka_lagi">Buka lagi daftar ini</string>
+    <string name="daftar_selesai">Daftar ini sudah selesai dan terkunci</string>
+    <plurals name="tanya_selesai">
+        <item quantity="other">%1$d barang belum dicatat harganya</item>
+    </plurals>
+    <string name="penjelasan_selesai">Stoknya belum bertambah sampai jumlah dan harga belinya dicatat.</string>
+    <string name="selesai_saja">Selesai saja</string>
+
+    <string name="status_belum">Belum dibeli</string>
+    <string name="status_dicari">Sedang dicari</string>
+    <string name="status_sudah">Sudah dibeli</string>
+    <string name="status_tidak_ada">Tidak tersedia</string>
+    <string name="simpan_status">Simpan status</string>
+    <string name="lanjut_catat">Lanjut catat harga beli</string>
+
+    <string name="judul_pembelian">Catat pembelian</string>
+    <string name="rencana_ringkas">Rencana %1$s</string>
+    <string name="di_luar_rencana">Di luar rencana</string>
+    <string name="jumlah_dibeli">Jumlah yang dibeli (%1$s)</string>
+    <string name="harga_sebenarnya">Harga sebenarnya per %1$s</string>
+    <string name="petunjuk_perkiraan">Perkiraan %1$s</string>
+    <string name="total_dibayar">Total dibayar</string>
+    <string name="petunjuk_total">Dihitung otomatis. Ubah kalau harganya ditawar.</string>
+    <string name="dibayar_pada">Dibayar %1$s</string>
+    <string name="stok_jadi">Stok %1$s setelah belanja</string>
+    <string name="sisa_tambah_beli">Sisa %1$s + beli %2$s</string>
+    <string name="hanya_beli">Sisa belum dihitung + beli %1$s</string>
+    <string name="simpan_pembelian">Simpan pembelian</string>
+    <string name="hapus_pembelian">Hapus pembelian</string>
+    <string name="tanya_hapus_pembelian">Hapus pembelian ini?</string>
+    <string name="penjelasan_hapus_pembelian">Stok dan uang tercatat akan berkurang.</string>
+    <string name="pembelian_barang">Pembelian %1$s</string>
+    <string name="satu_pembelian">%1$s, %2$s\n%3$s</string>
+    <string name="beli_lagi">Beli lagi</string>
+
+    <string name="nama_sayuran">Nama sayuran</string>
+    <string name="satuan">Satuan</string>
+    <string name="satuan_terkunci">Satuan tidak bisa diganti karena sudah ada catatan stok</string>
+    <string name="salah_nama">Isi nama sayuran</string>
+    <string name="salah_satuan">Isi satuan, misalnya kg</string>
+    <string name="nama_sudah_ada">Nama ini sudah dipakai</string>
+    <string name="diaktifkan_lagi">%1$s pernah dihapus dan sekarang ditampilkan lagi dengan satuan lamanya</string>
+    <string name="tanya_hapus">Hapus %1$s?</string>
+    <string name="penjelasan_hapus">Sayuran ini hilang dari daftar. Catatan stok lamanya tetap disimpan.</string>
+
+    <string name="menu_beranda">Beranda</string>
+    <string name="menu_stok">Stok</string>
+    <string name="menu_belanja">Belanja</string>
+    <string name="menu_keuangan">Keuangan</string>
+    <string name="menu_laporan">Laporan</string>
+    <string name="menu_riwayat">Riwayat</string>
+
+    <string name="perkiraan_belanja">Perkiraan belanja</string>
+    <string name="isi_sisa_dulu">Isi sisa stok dulu</string>
+    <string name="semua_cukup">Semua stok cukup</string>
+    <string name="banyak_barang">%1$d barang</string>
+    <string name="banyak_barang_tanpa_harga">%1$d barang, %2$d belum ada harganya</string>
+    <string name="langkah_hari_ini">Langkah hari ini</string>
+    <string name="langkah_stok">Hitung sisa sayur</string>
+    <string name="langkah_stok_rincian">%1$d dari %2$d sudah dihitung</string>
+    <string name="langkah_daftar">Simpan daftar belanja</string>
+    <string name="langkah_daftar_belum">Periksa jumlah dan harga dulu</string>
+    <string name="langkah_daftar_sudah">Sudah disimpan</string>
+    <string name="langkah_daftar_kosong">Tidak ada yang perlu dibeli</string>
+    <string name="langkah_uang">Catat omzet dan biaya</string>
+    <string name="langkah_uang_sudah">Omzet dan %1$d biaya tercatat</string>
+    <string name="tanda_selesai">✓</string>
+    <string name="langkah_selesai">Selesai</string>
+    <string name="langkah_ke">Langkah %1$d</string>
+    <string name="omzet_hari_ini">Omzet hari ini</string>
+    <string name="biaya_hari_ini">Biaya usaha hari ini</string>
+    <string name="stok_sayur">Stok sayur</string>
+    <string name="stok_belum_dihitung">Belum dihitung hari ini</string>
+    <string name="stok_ringkas">%1$d masih kurang, %2$d cukup</string>
+    <string name="stok_ringkas_belum">%1$d masih kurang, %2$d cukup, %3$d belum dihitung</string>
+    <string name="periksa_rencana">Periksa rencana belanja</string>
+    <string name="beranda_kosong_judul">Belum ada sayuran</string>
+    <string name="beranda_kosong_isi">Tulis dulu sayuran yang biasa dijual. Setelah itu sisa stok dan belanja bisa dihitung.</string>
+    <string name="tambah_sayuran_pertama">Tambah sayuran pertama</string>
+    <string name="hanya_di_hp">Semua catatan hanya tersimpan di HP ini. Jika aplikasi dihapus, catatan ikut hilang.</string>
+
+    <string name="masuk_kurang_keluar">Uang masuk dikurangi uang keluar</string>
+    <string name="belum_tentu_untung">Belum tentu sama dengan keuntungan</string>
+    <string name="omzet">Omzet</string>
+    <string name="omzet_belum_diisi">Omzet belum diisi</string>
+    <string name="belum_diisi">Belum diisi</string>
+    <string name="total_jualan">Total jualan hari itu</string>
+    <string name="belanja_sayur">Belanja sayur</string>
+    <string name="otomatis_dari_pembelian">Otomatis dari pembelian</string>
+    <string name="biaya">Biaya</string>
+    <string name="biaya_usaha">Biaya usaha</string>
+    <string name="banyak_catatan">%1$d catatan</string>
+    <string name="hari_diisi">%1$d hari diisi</string>
+    <string name="rincian_biaya">Rincian biaya usaha</string>
+    <string name="kosong_biaya">Belum ada biaya usaha pada tanggal ini.</string>
+    <string name="catat_omzet">Catat omzet</string>
+    <string name="ubah_omzet">Ubah omzet</string>
+    <string name="tambah_biaya">Tambah biaya</string>
+
+    <string name="judul_omzet">Omzet</string>
+    <string name="total_omzet">Total uang jualan</string>
+    <string name="catatan">Catatan, boleh kosong</string>
+    <string name="simpan_omzet">Simpan omzet</string>
+    <string name="hapus_omzet">Hapus omzet</string>
+    <string name="tanya_hapus_omzet">Hapus omzet tanggal ini?</string>
+    <string name="judul_biaya">Biaya usaha</string>
+    <string name="untuk_apa">Untuk apa?</string>
+    <string name="jumlah_uang_biaya">Jumlah uang</string>
+    <string name="simpan_biaya">Simpan biaya</string>
+    <string name="hapus_biaya">Hapus biaya</string>
+    <string name="tanya_hapus_biaya">Hapus biaya ini?</string>
+    <string name="salah_biaya_nol">Isi jumlah lebih dari 0</string>
+    <string name="bukan_belanja_sayur">Belanja sayur tidak dicatat di sini. Catat dari menu Belanja supaya tidak terhitung dua kali.</string>
+    <string name="bensin">Bensin</string>
+    <string name="retribusi">Retribusi pasar</string>
+    <string name="kantong">Kantong plastik</string>
+    <string name="upah">Upah</string>
+    <string name="lainnya">Lainnya</string>
+
+    <string name="harian">Harian</string>
+    <string name="tujuh_hari">7 hari</string>
+    <string name="bulanan">Bulanan</string>
+    <string name="periode_sebelumnya">Periode sebelumnya</string>
+    <string name="periode_berikutnya">Periode berikutnya</string>
+    <string name="omzet_per_hari">Omzet per hari</string>
+    <string name="ribu_rupiah">Dalam ribu rupiah</string>
+    <string name="bukan_keuntungan">Angka ini bukan keuntungan pasti, karena sebagian sayur yang dibeli mungkin belum terjual.</string>
+    <string name="lihat_riwayat">Lihat riwayat</string>
+    <string name="kosong_riwayat">Belum ada catatan pada periode ini.</string>
+    <string name="hari_ini">Hari ini</string>
+    <string name="bulan_ini">Bulan ini</string>
+    <string name="pilih_tanggal">Pilih tanggal</string>
+    <string name="pilih_rentang">Pilih tanggal awal dan akhir</string>
+    <string name="dua_baris">%1$s\n%2$s</string>
+
+    <string name="cari_nama_sayur">Cari nama sayur</string>
+    <string name="hapus_pencarian">Hapus pencarian</string>
+    <string name="tidak_ada_sayur">Tidak ada sayur yang cocok dengan “%1$s”.\nKetuk di sini untuk menampilkan semua.</string>
+    <string name="tidak_ada_catatan">Tidak ada catatan “%1$s” pada periode ini.\nKetuk di sini untuk menampilkan semua.</string>
+
+    <string name="judul_pengaturan">Pengaturan</string>
+    <string name="pengingat_belanja">Pengingat daftar belanja</string>
+    <string name="ingatkan_tiap_malam">Ingatkan tiap malam</string>
+    <string name="jam_pengingat">Jam pengingat</string>
+    <string name="penjelasan_pengingat">Pengingat hanya muncul kalau daftar belanja untuk besok belum disimpan. Supaya hemat baterai, munculnya bisa terlambat sampai satu jam.</string>
+    <string name="notifikasi_terblokir">Pengingat belum bisa muncul karena notifikasi LapakSayur dimatikan di HP ini.</string>
+    <string name="buka_setelan_hp">Buka setelan HP</string>
+    <string name="tawaran_judul">Mau diingatkan tiap malam?</string>
+    <string name="tawaran_isi">Kalau daftar belanja besok belum siap, HP memberi tahu sekitar jam %1$s.</string>
+    <string name="tawaran_ya">Ingatkan saya</string>
+    <string name="tawaran_tidak">Tidak usah</string>
+    <string name="tawaran_ditolak">Pengingat bisa dinyalakan nanti di Pengaturan</string>
+    <string name="tawaran_diterima">Pengingat menyala, sekitar jam %1$s</string>
+    <string name="notifikasi_judul">Daftar belanja besok belum siap</string>
+    <string name="notifikasi_hitung_sisa">Hitung sisa sayur dulu, lalu simpan daftar belanjanya.</string>
+    <string name="notifikasi_simpan_daftar">Periksa jumlah dan harganya, lalu simpan daftar belanjanya.</string>
+
+    <string-array name="pilihan_satuan">
+        <item>kg</item>
+        <item>ons</item>
+        <item>gram</item>
+        <item>ikat</item>
+        <item>buah</item>
+        <item>bungkus</item>
+        <item>karung</item>
+    </string-array>
+</resources>

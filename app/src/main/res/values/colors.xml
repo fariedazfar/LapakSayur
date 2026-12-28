@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hijau">#17603A</color>
+    <color name="hijau_muda">#DCEFD9</color>
+    <color name="hijau_tua">#0F4527</color>
+    <color name="latar">#F2F5EF</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="kuning">#FFE14D</color>
+    <color name="teks">#17211B</color>
+    <color name="teks_kedua">#506056</color>
+    <color name="garis">#D5DDD3</color>
+    <color name="merah">#B4310A</color>
+    <color name="status_belum">#E6EAE4</color>
+    <color name="status_dicari">#DDE9F7</color>
+    <color name="status_dicari_teks">#1D4E89</color>
+    <color name="status_tidak_ada">#FCE4DA</color>
+    <color name="status_tidak_ada_teks">#8F2607</color>
+</resources>

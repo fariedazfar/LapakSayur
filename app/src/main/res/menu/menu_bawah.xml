@@ -1,0 +1,12 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_beranda" android:icon="@drawable/ic_beranda"
+        android:title="@string/menu_beranda" />
+    <item android:id="@+id/menu_stok" android:icon="@drawable/ic_stok"
+        android:title="@string/menu_stok" />
+    <item android:id="@+id/menu_belanja" android:icon="@drawable/ic_belanja"
+        android:title="@string/menu_belanja" />
+    <item android:id="@+id/menu_keuangan" android:icon="@drawable/ic_keuangan"
+        android:title="@string/menu_keuangan" />
+    <item android:id="@+id/menu_laporan" android:icon="@drawable/ic_laporan"
+        android:title="@string/menu_laporan" />
+</menu>

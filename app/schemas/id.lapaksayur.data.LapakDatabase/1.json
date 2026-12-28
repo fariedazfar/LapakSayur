@@ -1,0 +1,277 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "a210b16a04a1d3c96b70289191ba5200",
+    "entities": [
+      {
+        "tableName": "sayuran",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `nama` TEXT NOT NULL COLLATE NOCASE, `satuan` TEXT NOT NULL, `status_aktif` INTEGER NOT NULL DEFAULT 1)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nama",
+            "columnName": "nama",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "satuan",
+            "columnName": "satuan",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "statusAktif",
+            "columnName": "status_aktif",
+            "affinity": "INTEGER",
+            "notNull": true,
+            "defaultValue": "1"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_sayuran_nama",
+            "unique": true,
+            "columnNames": [
+              "nama"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_sayuran_nama` ON `${TABLE_NAME}` (`nama`)"
+          }
+        ]
+      },
+      {
+        "tableName": "stok_harian",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sayuran_id` INTEGER NOT NULL, `tanggal` TEXT NOT NULL, `target_stok` REAL NOT NULL, `stok_sisa` REAL NOT NULL, FOREIGN KEY(`sayuran_id`) REFERENCES `sayuran`(`id`) ON UPDATE NO ACTION ON DELETE RESTRICT )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sayuranId",
+            "columnName": "sayuran_id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tanggal",
+            "columnName": "tanggal",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetStok",
+            "columnName": "target_stok",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "stokSisa",
+            "columnName": "stok_sisa",
+            "affinity": "REAL",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_stok_harian_sayuran_id_tanggal",
+            "unique": true,
+            "columnNames": [
+              "sayuran_id",
+              "tanggal"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_stok_harian_sayuran_id_tanggal` ON `${TABLE_NAME}` (`sayuran_id`, `tanggal`)"
+          },
+          {
+            "name": "index_stok_harian_tanggal",
+            "unique": false,
+            "columnNames": [
+              "tanggal"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_stok_harian_tanggal` ON `${TABLE_NAME}` (`tanggal`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "sayuran",
+            "onDelete": "RESTRICT",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "sayuran_id"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "daftar_belanja",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `tanggal` TEXT NOT NULL, `status_daftar` TEXT NOT NULL DEFAULT 'DRAF', `catatan` TEXT)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tanggal",
+            "columnName": "tanggal",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "statusDaftar",
+            "columnName": "status_daftar",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "'DRAF'"
+          },
+          {
+            "fieldPath": "catatan",
+            "columnName": "catatan",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_daftar_belanja_tanggal",
+            "unique": true,
+            "columnNames": [
+              "tanggal"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_daftar_belanja_tanggal` ON `${TABLE_NAME}` (`tanggal`)"
+          }
+        ]
+      },
+      {
+        "tableName": "detail_daftar_belanja",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `daftar_id` INTEGER NOT NULL, `sayuran_id` INTEGER NOT NULL, `jumlah_rencana` REAL NOT NULL, `harga_estimasi` INTEGER, `status_beli` TEXT NOT NULL DEFAULT 'BELUM_DIBELI', FOREIGN KEY(`daftar_id`) REFERENCES `daftar_belanja`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE , FOREIGN KEY(`sayuran_id`) REFERENCES `sayuran`(`id`) ON UPDATE NO ACTION ON DELETE RESTRICT )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "daftarId",
+            "columnName": "daftar_id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sayuranId",
+            "columnName": "sayuran_id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "jumlahRencana",
+            "columnName": "jumlah_rencana",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hargaEstimasi",
+            "columnName": "harga_estimasi",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "statusBeli",
+            "columnName": "status_beli",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "'BELUM_DIBELI'"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_detail_daftar_belanja_daftar_id_sayuran_id",
+            "unique": true,
+            "columnNames": [
+              "daftar_id",
+              "sayuran_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_detail_daftar_belanja_daftar_id_sayuran_id` ON `${TABLE_NAME}` (`daftar_id`, `sayuran_id`)"
+          },
+          {
+            "name": "index_detail_daftar_belanja_sayuran_id",
+            "unique": false,
+            "columnNames": [
+              "sayuran_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_detail_daftar_belanja_sayuran_id` ON `${TABLE_NAME}` (`sayuran_id`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "daftar_belanja",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "daftar_id"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          },
+          {
+            "table": "sayuran",
+            "onDelete": "RESTRICT",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "sayuran_id"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'a210b16a04a1d3c96b70289191ba5200')"
+    ]
+  }
+}

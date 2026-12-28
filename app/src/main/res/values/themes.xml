@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LapakSayur" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/hijau</item>
+        <item name="colorOnPrimary">@color/putih</item>
+        <item name="colorPrimaryContainer">@color/hijau_muda</item>
+        <item name="colorOnPrimaryContainer">@color/hijau</item>
+        <item name="colorSecondaryContainer">@color/hijau_muda</item>
+        <item name="colorOnSecondaryContainer">@color/hijau</item>
+        <item name="android:colorBackground">@color/latar</item>
+        <item name="colorOnBackground">@color/teks</item>
+        <item name="colorSurface">@color/latar</item>
+        <item name="colorOnSurface">@color/teks</item>
+        <item name="colorOnSurfaceVariant">@color/teks_kedua</item>
+        <item name="colorSurfaceContainerLow">@color/putih</item>
+        <item name="colorSurfaceContainerHigh">@color/putih</item>
+        <item name="colorOutline">@color/teks_kedua</item>
+        <item name="colorOutlineVariant">@color/garis</item>
+        <item name="colorError">@color/merah</item>
+        <item name="toolbarStyle">@style/ToolbarHijau</item>
+        <item name="actionMenuTextColor">@color/putih</item>
+    </style>
+
+    <style name="ToolbarHijau" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/hijau</item>
+        <item name="titleTextColor">@color/putih</item>
+        <item name="navigationIconTint">@color/putih</item>
+    </style>
+
+    <style name="KartuPutih" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/putih</item>
+    </style>
+
+    <style name="Tombol" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="TombolGaris" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!-- Tombol pilihan yang berjajar, misalnya Harian, 7 hari, Bulanan. -->
+    <style name="TombolPilihan" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+
+    <style name="ChipKategori" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/teks</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="chipBackgroundColor">@color/latar_chip</item>
+    </style>
+
+    <style name="TombolLangkah" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minWidth">56dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:paddingStart">0dp</item>
+        <item name="android:paddingEnd">0dp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+</resources>

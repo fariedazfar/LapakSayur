@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="8dp">
+
+    <ImageButton
+        android:id="@+id/sebelumnya"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/hari_sebelumnya"
+        android:src="@drawable/ic_kiri" />
+
+    <Button
+        android:id="@+id/tanggal"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:minHeight="48dp"
+        android:textSize="16sp" />
+
+    <ImageButton
+        android:id="@+id/berikutnya"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/hari_berikutnya"
+        android:src="@drawable/ic_kanan" />
+</LinearLayout>
