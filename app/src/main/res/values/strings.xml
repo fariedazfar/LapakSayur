@@ -5,6 +5,7 @@
     <string name="judul_hitung_sisa">Hitung sisa</string>
     <string name="judul_rencana">Rencana belanja</string>
     <string name="judul_sayuran">Data sayuran</string>
+    <string name="menu_tambah_sayuran">+ Data sayuran</string>
 
     <string name="kembali">Kembali</string>
     <string name="batal">Batal</string>
@@ -158,8 +159,8 @@
     <string name="tambah_sayuran_pertama">Tambah sayuran pertama</string>
     <string name="hanya_di_hp">Semua catatan hanya tersimpan di HP ini. Jika aplikasi dihapus, catatan ikut hilang.</string>
 
-    <string name="masuk_kurang_keluar">Uang masuk dikurangi uang keluar</string>
-    <string name="belum_tentu_untung">Belum tentu sama dengan keuntungan</string>
+    <string name="masuk_kurang_keluar">Laba bersih</string>
+    <string name="belum_tentu_untung"></string>
     <string name="omzet">Omzet</string>
     <string name="omzet_belum_diisi">Omzet belum diisi</string>
     <string name="belum_diisi">Belum diisi</string>
